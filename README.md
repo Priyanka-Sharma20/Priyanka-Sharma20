@@ -1,4 +1,4 @@
-# 💫 About Me:
+#  About Me:
 A Business-Focused Data Analyst dedicated to closing the loop between complex data architecture and executive strategy. While many can write code, my focus is on translating raw metrics into clear financial and operational advantages that stakeholders can act on immediately.<br><br>My core day-to-day expertise involves engineering clean datasets using Python, deploying targeted analytical models, and constructing interactive BI dashboards (Tableau/Power BI) that track live corporate performance and mitigate risks.<br><br>Rather than just optimizing code execution, I analyze data through a commercial lens, identifying growth opportunities, isolating root causes of customer drop-off, and projecting market trends to keep inventory and operations ahead of the curve.<br><br>I thrive at the intersection of technical analytics and corporate execution, delivering data products that are accurate, highly maintainable, and built to drive business growth.
 
 
